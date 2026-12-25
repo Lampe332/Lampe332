@@ -6,9 +6,9 @@
 Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extensions around them. The code is here, and the apps are free.
 
 <p align="center">
-<a href="https://github.com/Lampe332/seanime-mobile"><img src="assets/seanime-mobile.webp" width="208" alt="Seanime Mobile on two phones"></a>
-<a href="https://github.com/Lampe332/lorelamp"><img src="assets/lampion.webp" width="208" alt="Lampion, a glowing paper lantern shaped like a speech bubble"></a>
-<a href="https://github.com/Lampe332/flimmer"><img src="assets/flimmer.webp" width="208" alt="The Flimmer home screen with rows of movies and shows"></a>
+<a href="https://github.com/Lampe332/seanime-mobile"><img src="assets/tile-seanime-mobile.webp" width="208" alt="Seanime Mobile on two phones"></a>
+<a href="https://github.com/Lampe332/lorelamp"><img src="assets/tile-lampion.webp" width="208" alt="Lampion, a glowing paper lantern shaped like a speech bubble"></a>
+<a href="https://github.com/Lampe332/flimmer"><img src="assets/tile-flimmer.webp" width="208" alt="The Flimmer home screen with rows of movies and shows"></a>
 </p>
 
 - **[Seanime Mobile](https://github.com/Lampe332/seanime-mobile)**: watch anime and read manga on Android, with AniList and MyAnimeList sync
