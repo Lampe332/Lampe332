@@ -20,13 +20,33 @@ Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extens
 <a href="https://github.com/Lampe332/seanime-mobile"><img src="https://img.shields.io/github/stars/Lampe332/seanime-mobile?style=flat-square&color=6152df&labelColor=1b1a2b" alt="Stars"></a>
 </p>
 
+<br>
+
+<a href="https://github.com/Lampe332/flimmer"><img src="assets/flimmer-showcase.webp" width="100%" alt="Flimmer. Movies and shows on your PC, phone and tablet. The home screen on a PC, with the player and a title page on two phones in front."></a>
+
+**[Flimmer](https://github.com/Lampe332/flimmer)** is my app for movies and shows, for Windows and Android. Your watchlist, history and progress sync over your own Wi-Fi, so you can stop on the PC and continue on the phone. There is no account, and you add your own sources here too.
+
+<p>
+<a href="https://github.com/Lampe332/flimmer/releases/latest"><img src="assets/download-flimmer.svg" height="44" alt="Download Flimmer on GitHub"></a>
+</p>
+
+<br>
+
+<a href="https://github.com/Lampe332/rondo"><img src="assets/rondo-showcase.webp" width="100%" alt="Rondo. Roleplay with AI characters on your own PC. The home screen on a PC, with a chat and the character library on two phones in front."></a>
+
+**[Rondo](https://github.com/Lampe332/rondo)** is for roleplay with AI characters. The model runs on your own graphics card and the stories stay on your disk. You can also chat from your phone over Wi-Fi. It's a beta for Windows. The pictures show the next version, and the current download still has the old name, Lorelamp.
+
+<p>
+<a href="https://github.com/Lampe332/rondo"><img src="assets/github-rondo.svg" height="44" alt="See Rondo on GitHub"></a>
+</p>
+
+<br>
+
 Other things I made:
 
 - [claude-usage-saver](https://github.com/Lampe332/claude-usage-saver): a Claude Code skill that stretches your usage limit
 - [tandem](https://github.com/Lampe332/tandem): lets Claude Code and Codex message each other and share work
 - [Sonavellum](https://github.com/Lampe332/Sonavellum): themes and a sleep timer for the Audible web player
 - [seanime-medley](https://github.com/Lampe332/seanime-medley): one Seanime extension with 45 anime streaming sources
-- [Flimmer](https://github.com/Lampe332/flimmer): movies and shows on your PC, phone and tablet
-- *Coming soon*: a chat app for AI characters that runs on your own PC
 - [7DtD Survival Companion](https://github.com/Lampe332/7dtd-survival-companion): maps, builds and horde nights for 7 Days to Die
 - [free-my-tv-lg](https://github.com/Lampe332/free-my-tv-lg): an ad-free home screen for LG TVs
