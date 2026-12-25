@@ -22,10 +22,11 @@ Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extens
 
 Other things I made:
 
-- [7DtD Survival Companion](https://github.com/Lampe332/7dtd-survival-companion): maps, builds and horde nights for 7 Days to Die
-- [seanime-medley](https://github.com/Lampe332/seanime-medley): one Seanime extension with 45 anime streaming sources
-- [Sonavellum](https://github.com/Lampe332/Sonavellum): themes and a sleep timer for the Audible web player
-- [tandem](https://github.com/Lampe332/tandem): lets Claude Code and Codex message each other and share work
 - [claude-usage-saver](https://github.com/Lampe332/claude-usage-saver): a Claude Code skill that stretches your usage limit
+- [tandem](https://github.com/Lampe332/tandem): lets Claude Code and Codex message each other and share work
+- [Sonavellum](https://github.com/Lampe332/Sonavellum): themes and a sleep timer for the Audible web player
+- [seanime-medley](https://github.com/Lampe332/seanime-medley): one Seanime extension with 45 anime streaming sources
+- [Flimmer](https://github.com/Lampe332/flimmer): movies and shows on your PC, phone and tablet
+- *Coming soon*: a chat app for AI characters that runs on your own PC
+- [7DtD Survival Companion](https://github.com/Lampe332/7dtd-survival-companion): maps, builds and horde nights for 7 Days to Die
 - [free-my-tv-lg](https://github.com/Lampe332/free-my-tv-lg): an ad-free home screen for LG TVs
-- [flowing-light-backgrounds](https://github.com/Lampe332/flowing-light-backgrounds): two looping backgrounds, free to use
