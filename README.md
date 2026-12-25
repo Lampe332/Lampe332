@@ -1,4 +1,7 @@
-<img src="assets/banner.svg" width="100%" alt="A desk lamp lights up the name Lampe. Below it: Apps for anime, movies, games and AI.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+  <img src="assets/banner-still.webp" width="100%" alt="A small metal desk lamp switches on and lights up the word LAMPE, built from marquee letters full of light bulbs.">
+</picture>
 
 Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extensions around them. The code is here, and the apps are free.
 
