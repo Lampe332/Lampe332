@@ -34,10 +34,10 @@ Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extens
 
 <a href="https://github.com/Lampe332/rondo"><img src="assets/rondo-showcase.webp" width="100%" alt="Rondo. Roleplay with AI characters on your own PC. The home screen on a PC, with a chat and the character library on two phones in front."></a>
 
-**[Rondo](https://github.com/Lampe332/rondo)** is for roleplay with AI characters. The model runs on your own graphics card and the stories stay on your disk. You can also chat from your phone over Wi-Fi. It's a beta for Windows. The pictures show the next version, and the current download still has the old name, Lorelamp.
+**[Rondo](https://github.com/Lampe332/rondo)** is for roleplay with AI characters. The model runs on your own graphics card and the stories stay on your disk. It has group chats and lorebooks, and you can keep chatting from your phone over Wi-Fi while the PC is on. It's still a beta, for Windows.
 
 <p>
-<a href="https://github.com/Lampe332/rondo"><img src="assets/github-rondo.svg" height="44" alt="See Rondo on GitHub"></a>
+<a href="https://github.com/Lampe332/rondo/releases/latest"><img src="assets/download-rondo.svg" height="44" alt="Download Rondo on GitHub"></a>
 </p>
 
 <br>
