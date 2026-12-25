@@ -17,7 +17,7 @@ Hi, I'm Lampe. I build apps for Windows and Android, plus a few tools and extens
 <p>
 <a href="https://github.com/Lampe332/seanime-mobile/releases/latest"><img src="https://img.shields.io/github/v/release/Lampe332/seanime-mobile?style=flat-square&label=version&color=6152df&labelColor=1b1a2b" alt="Latest version"></a>
 <a href="https://github.com/Lampe332/seanime-mobile/releases"><img src="https://img.shields.io/github/downloads/Lampe332/seanime-mobile/total?style=flat-square&color=6152df&labelColor=1b1a2b" alt="Total downloads"></a>
-<a href="https://github.com/Lampe332/seanime-mobile/stargazers"><img src="https://img.shields.io/github/stars/Lampe332/seanime-mobile?style=flat-square&color=6152df&labelColor=1b1a2b" alt="Stars"></a>
+<a href="https://github.com/Lampe332/seanime-mobile"><img src="https://img.shields.io/github/stars/Lampe332/seanime-mobile?style=flat-square&color=6152df&labelColor=1b1a2b" alt="Stars"></a>
 </p>
 
 Other things I made:
